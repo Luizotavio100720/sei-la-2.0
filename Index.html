@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal AgroSustentável - Agrinho 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Portal AgroSustentável</h1>
+        <p>Agro Forte, Futuro Sustentável: O Equilíbrio entre Produção e Meio Ambiente</p>
+    </header>
+
+    <main>
+        <section class="modulo-projeto">
+            <h2>🌱 Jornada Interativa: O Ciclo do Pinhão</h2>
+            <p class="subtitulo">Descubra como o manejo correto protege a floresta de Araucárias e gera renda para o campo.</p>
+            
+            <div class="botoes-ciclo">
+                <button onclick="mostrarFase('semente')">1. A Semente</button>
+                <button onclick="mostrarFase('crescimento')">2. O Crescimento</button>
+                <button onclick="mostrarFase('pinha')">3. A Pinha</button>
+                <button onclick="mostrarFase('colheita')">4. Colheita Sustentável</button>
+            </div>
+
+            <div id="conteudo-fase" class="painel-info">
+                <h3>Clique em uma das fases acima para iniciar a jornada do pinhão!</h3>
+            </div>
+        </section>
+
+        <hr class="divisor">
+
+        <section class="modulo-projeto">
+            <h2>💧 Simulador: Guardião da Água</h2>
+            <p class="subtitulo">Teste a eficiência de diferentes sistemas de irrigação e veja o impacto no ecossistema.</p>
+            
+            <div class="configuracao-simulador">
+                <label for="metodo">Escolha o Método de Irrigação:</label>
+                <select id="metodo">
+                    <option value="inundacao">Irrigação por Inundação (Tradicional)</option>
+                    <option value="aspersao">Aspersão Comum</option>
+                    <option value="gotejamento">Gotejamento (Inteligente)</option>
+                </select>
+                <button class="btn-simular" onclick="simularIrrigacao()">Simular Impacto</button>
+            </div>
+
+            <div id="resultado-agua" class="painel-resultado escondido">
+                </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto Agrinho 2026 — Programação Web para a Sustentabilidade</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
